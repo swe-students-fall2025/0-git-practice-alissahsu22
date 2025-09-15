@@ -6,3 +6,6 @@
 
 ### Jacob Ng (git - jng20) Comment 
 - This was a really cool website. I think its interesting that artists are now being asked to integrate ai in their work because when generative ai came out, there were big issues against ai art. I do think that ai art still has a long way to go because from the works I've seen, there's always something off with the creation. 
+
+### Lucy Hartigan (git - lucyhartigan) Comment 
+- I really enjoyed reading this article. The use of AI for art and generative imagery is very interesting especially when it comes to making sure that artists still maintain credit for their work. I think that it is very cool that this also allows artists to use AI in their work without any prior experience in ML. 
